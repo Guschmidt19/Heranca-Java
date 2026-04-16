@@ -1,4 +1,4 @@
-# Cap 8 – Herança em Java | Fintech
+Herança em Java | Fintech
 
 Atividade prática do Capítulo 8 do curso de Java na FIAP, com foco em **herança e polimorfismo**. Evolução do projeto Fintech anterior, agora com hierarquia de classes: tipos de conta, tipos de produto/serviço, lançamentos financeiros e categorias de gasto usando herança.
 
